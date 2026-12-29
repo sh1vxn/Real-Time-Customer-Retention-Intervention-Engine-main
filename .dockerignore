@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.git
+.github
+venv/
+.venv/
+notebooks/
+data/raw/
+docs/
+.pytest_cache/
