@@ -7,6 +7,7 @@
 ![Feast](https://img.shields.io/badge/Feature_Store-Feast-orange)
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Deploy-Docker-2496ED?logo=docker&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > **In one sentence:** Sentinel predicts *which customers are about to leave* (churn), explains *why*, and serves the answer through a fast API and a point-and-click dashboard, so a retention team can step in with an offer **before** the customer is gone.
 
@@ -237,3 +238,9 @@ The image runs as a non-root user and has a health check on `/health`.
 - `/metrics` returns simple JSON counters, not Prometheus format.
 
 **Next steps:** Prometheus + Grafana monitoring and drift detection (e.g. Evidently), scheduled retraining (Airflow), a model registry, Kubernetes deployment, and Redis as the production online store.
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE) © 2026 sh1vxn.
